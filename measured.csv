@@ -1,0 +1,5 @@
+object,source_triangles,evaluated_mesh_triangles,instance_count,instance_triangles,real_triangles
+A_GN_Instances,0,0,25,2000,2000
+B_SubsurfCube,12,768,0,0,768
+C_MirrorHalf,12,24,0,0,24
+D_ArrayCone,22,154,0,0,154
